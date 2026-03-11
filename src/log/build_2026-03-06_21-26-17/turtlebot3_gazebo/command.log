@@ -1,0 +1,2 @@
+Invoking command in '/home/mansa/red_ball_ws/src/build/turtlebot3_gazebo': /usr/bin/cmake /home/mansa/red_ball_ws/src/turtlebot3_simulations/turtlebot3_gazebo -DCMAKE_INSTALL_PREFIX=/home/mansa/red_ball_ws/src/install/turtlebot3_gazebo
+Invoked command in '/home/mansa/red_ball_ws/src/build/turtlebot3_gazebo' returned '1': /usr/bin/cmake /home/mansa/red_ball_ws/src/turtlebot3_simulations/turtlebot3_gazebo -DCMAKE_INSTALL_PREFIX=/home/mansa/red_ball_ws/src/install/turtlebot3_gazebo

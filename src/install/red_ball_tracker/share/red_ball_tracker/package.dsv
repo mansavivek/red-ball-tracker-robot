@@ -1,0 +1,6 @@
+source;share/red_ball_tracker/hook/pythonpath.ps1
+source;share/red_ball_tracker/hook/pythonpath.dsv
+source;share/red_ball_tracker/hook/pythonpath.sh
+source;../../build/red_ball_tracker/share/red_ball_tracker/hook/pythonpath_develop.ps1
+source;../../build/red_ball_tracker/share/red_ball_tracker/hook/pythonpath_develop.dsv
+source;../../build/red_ball_tracker/share/red_ball_tracker/hook/pythonpath_develop.sh

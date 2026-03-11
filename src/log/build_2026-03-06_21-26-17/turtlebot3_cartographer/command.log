@@ -1,0 +1,6 @@
+Invoking command in '/home/mansa/red_ball_ws/src/build/turtlebot3_cartographer': /usr/bin/cmake /home/mansa/red_ball_ws/src/turtlebot3/turtlebot3_cartographer -DCMAKE_INSTALL_PREFIX=/home/mansa/red_ball_ws/src/install/turtlebot3_cartographer
+Invoked command in '/home/mansa/red_ball_ws/src/build/turtlebot3_cartographer' returned '0': /usr/bin/cmake /home/mansa/red_ball_ws/src/turtlebot3/turtlebot3_cartographer -DCMAKE_INSTALL_PREFIX=/home/mansa/red_ball_ws/src/install/turtlebot3_cartographer
+Invoking command in '/home/mansa/red_ball_ws/src/build/turtlebot3_cartographer': /usr/bin/cmake --build /home/mansa/red_ball_ws/src/build/turtlebot3_cartographer -- -j6 -l6
+Invoked command in '/home/mansa/red_ball_ws/src/build/turtlebot3_cartographer' returned '0': /usr/bin/cmake --build /home/mansa/red_ball_ws/src/build/turtlebot3_cartographer -- -j6 -l6
+Invoking command in '/home/mansa/red_ball_ws/src/build/turtlebot3_cartographer': /usr/bin/cmake --install /home/mansa/red_ball_ws/src/build/turtlebot3_cartographer
+Invoked command in '/home/mansa/red_ball_ws/src/build/turtlebot3_cartographer' returned '0': /usr/bin/cmake --install /home/mansa/red_ball_ws/src/build/turtlebot3_cartographer

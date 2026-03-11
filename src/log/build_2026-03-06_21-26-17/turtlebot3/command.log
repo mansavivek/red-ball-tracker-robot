@@ -1,0 +1,6 @@
+Invoking command in '/home/mansa/red_ball_ws/src/build/turtlebot3': /usr/bin/cmake /home/mansa/red_ball_ws/src/turtlebot3/turtlebot3 -DCMAKE_INSTALL_PREFIX=/home/mansa/red_ball_ws/src/install/turtlebot3
+Invoked command in '/home/mansa/red_ball_ws/src/build/turtlebot3' returned '0': /usr/bin/cmake /home/mansa/red_ball_ws/src/turtlebot3/turtlebot3 -DCMAKE_INSTALL_PREFIX=/home/mansa/red_ball_ws/src/install/turtlebot3
+Invoking command in '/home/mansa/red_ball_ws/src/build/turtlebot3': /usr/bin/cmake --build /home/mansa/red_ball_ws/src/build/turtlebot3 -- -j6 -l6
+Invoked command in '/home/mansa/red_ball_ws/src/build/turtlebot3' returned '0': /usr/bin/cmake --build /home/mansa/red_ball_ws/src/build/turtlebot3 -- -j6 -l6
+Invoking command in '/home/mansa/red_ball_ws/src/build/turtlebot3': /usr/bin/cmake --install /home/mansa/red_ball_ws/src/build/turtlebot3
+Invoked command in '/home/mansa/red_ball_ws/src/build/turtlebot3' returned '0': /usr/bin/cmake --install /home/mansa/red_ball_ws/src/build/turtlebot3

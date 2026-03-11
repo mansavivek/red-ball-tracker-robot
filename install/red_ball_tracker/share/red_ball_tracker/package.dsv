@@ -1,0 +1,3 @@
+source;share/red_ball_tracker/hook/pythonpath.ps1
+source;share/red_ball_tracker/hook/pythonpath.dsv
+source;share/red_ball_tracker/hook/pythonpath.sh

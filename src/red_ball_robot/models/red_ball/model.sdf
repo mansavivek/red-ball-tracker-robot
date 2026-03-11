@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<sdf version="1.7">
+<model name="red_ball">
+  <static>true</static>
+
+  <link name="link">
+    <pose>2 0 0.05 0 0 0</pose> <!-- x=1m, y=0, z=0.05m -->
+    <collision name="collision">
+      <geometry>
+        <sphere>
+          <radius>0.25</radius>
+        </sphere>
+      </geometry>
+    </collision>
+    <visual name="visual">
+      <geometry>
+        <sphere>
+          <radius>0.25</radius>
+        </sphere>
+      </geometry>
+      <material>
+        <ambient>1 0 0 1</ambient>
+        <diffuse>1 0 0 1</diffuse>
+      </material>
+    </visual>
+  </link>
+</model>
+</sdf>

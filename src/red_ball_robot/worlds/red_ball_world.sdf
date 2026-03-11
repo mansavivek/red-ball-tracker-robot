@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<sdf version="1.7">
+
+<world name="red_ball_world">
+
+  <plugin
+      filename="gz-sim-physics-system"
+      name="gz::sim::systems::Physics"/>
+
+  <plugin
+      filename="gz-sim-user-commands-system"
+      name="gz::sim::systems::UserCommands"/>
+
+  <plugin
+      filename="gz-sim-scene-broadcaster-system"
+      name="gz::sim::systems::SceneBroadcaster"/>
+
+  <!-- THIS ENABLES CAMERA + LIDAR -->
+  <plugin
+      filename="gz-sim-sensors-system"
+      name="gz::sim::systems::Sensors"/>
+
+  <!-- Ground -->
+  <include>
+    <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Ground Plane</uri>
+  </include>
+
+  <!-- Light -->
+  <include>
+    <uri>https://fuel.gazebosim.org/1.0/OpenRobotics/models/Sun</uri>
+  </include>
+  
+
+  <include>
+    <name>robot1</name>
+    <uri>file:///home/mansa/red_ball_ws/src/red_ball_robot/models/turtlebot3_custom</uri>
+    <pose>0 0 0.1 0 0 0</pose>
+  </include>
+
+  <include>
+    <name>red_ball</name>
+    <uri>file:///home/mansa/red_ball_ws/src/red_ball_robot/models/red_ball</uri>
+    <pose>1 0 0.1 0 0 0</pose>
+  </include>
+
+</world>
+
+</sdf>

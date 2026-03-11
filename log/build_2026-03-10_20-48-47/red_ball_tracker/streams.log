@@ -1,0 +1,39 @@
+[0.493s] Invoking command in '/home/mansa/red_ball_ws/src/red_ball_tracker': PYTHONPATH=/home/mansa/red_ball_ws/build/red_ball_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/red_ball_tracker build --build-base /home/mansa/red_ball_ws/build/red_ball_tracker/build install --record /home/mansa/red_ball_ws/build/red_ball_tracker/install.log --single-version-externally-managed install_data
+[0.675s] running egg_info
+[0.675s] creating ../../build/red_ball_tracker/red_ball_tracker.egg-info
+[0.675s] writing ../../build/red_ball_tracker/red_ball_tracker.egg-info/PKG-INFO
+[0.675s] writing dependency_links to ../../build/red_ball_tracker/red_ball_tracker.egg-info/dependency_links.txt
+[0.675s] writing entry points to ../../build/red_ball_tracker/red_ball_tracker.egg-info/entry_points.txt
+[0.675s] writing requirements to ../../build/red_ball_tracker/red_ball_tracker.egg-info/requires.txt
+[0.675s] writing top-level names to ../../build/red_ball_tracker/red_ball_tracker.egg-info/top_level.txt
+[0.676s] writing manifest file '../../build/red_ball_tracker/red_ball_tracker.egg-info/SOURCES.txt'
+[0.676s] reading manifest file '../../build/red_ball_tracker/red_ball_tracker.egg-info/SOURCES.txt'
+[0.677s] writing manifest file '../../build/red_ball_tracker/red_ball_tracker.egg-info/SOURCES.txt'
+[0.678s] running build
+[0.678s] running build_py
+[0.678s] creating /home/mansa/red_ball_ws/build/red_ball_tracker/build
+[0.678s] creating /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib
+[0.678s] creating /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker
+[0.678s] copying red_ball_tracker/ball_follower.py -> /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker
+[0.678s] copying red_ball_tracker/__init__.py -> /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker
+[0.678s] running install
+[0.678s] running install_lib
+[0.679s] creating /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker
+[0.679s] copying /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker/ball_follower.py -> /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker
+[0.679s] copying /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker/__init__.py -> /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker
+[0.679s] byte-compiling /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker/ball_follower.py to ball_follower.cpython-310.pyc
+[0.680s] byte-compiling /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker/__init__.py to __init__.cpython-310.pyc
+[0.680s] running install_data
+[0.680s] creating /home/mansa/red_ball_ws/install/red_ball_tracker/share
+[0.680s] creating /home/mansa/red_ball_ws/install/red_ball_tracker/share/ament_index
+[0.680s] creating /home/mansa/red_ball_ws/install/red_ball_tracker/share/ament_index/resource_index
+[0.680s] creating /home/mansa/red_ball_ws/install/red_ball_tracker/share/ament_index/resource_index/packages
+[0.680s] copying resource/red_ball_tracker -> /home/mansa/red_ball_ws/install/red_ball_tracker/share/ament_index/resource_index/packages
+[0.680s] creating /home/mansa/red_ball_ws/install/red_ball_tracker/share/red_ball_tracker
+[0.680s] copying package.xml -> /home/mansa/red_ball_ws/install/red_ball_tracker/share/red_ball_tracker
+[0.680s] running install_egg_info
+[0.682s] Copying ../../build/red_ball_tracker/red_ball_tracker.egg-info to /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker-0.0.0-py3.10.egg-info
+[0.682s] running install_scripts
+[0.697s] Installing ball_follower script to /home/mansa/red_ball_ws/install/red_ball_tracker/lib/red_ball_tracker
+[0.697s] writing list of installed files to '/home/mansa/red_ball_ws/build/red_ball_tracker/install.log'
+[0.717s] Invoked command in '/home/mansa/red_ball_ws/src/red_ball_tracker' returned '0': PYTHONPATH=/home/mansa/red_ball_ws/build/red_ball_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/red_ball_tracker build --build-base /home/mansa/red_ball_ws/build/red_ball_tracker/build install --record /home/mansa/red_ball_ws/build/red_ball_tracker/install.log --single-version-externally-managed install_data

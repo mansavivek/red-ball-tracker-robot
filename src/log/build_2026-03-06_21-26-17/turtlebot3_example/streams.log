@@ -1,0 +1,31 @@
+[0.634s] Invoking command in '/home/mansa/red_ball_ws/src/build/turtlebot3_example': PYTHONPATH=/home/mansa/red_ball_ws/src/build/turtlebot3_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mansa/red_ball_ws/src/build/turtlebot3_example/build --no-deps symlink_data
+[0.815s] running develop
+[0.932s] running egg_info
+[0.932s] creating turtlebot3_example.egg-info
+[0.932s] writing turtlebot3_example.egg-info/PKG-INFO
+[0.932s] writing dependency_links to turtlebot3_example.egg-info/dependency_links.txt
+[0.932s] writing entry points to turtlebot3_example.egg-info/entry_points.txt
+[0.933s] writing requirements to turtlebot3_example.egg-info/requires.txt
+[0.933s] writing top-level names to turtlebot3_example.egg-info/top_level.txt
+[0.933s] writing manifest file 'turtlebot3_example.egg-info/SOURCES.txt'
+[0.935s] reading manifest file 'turtlebot3_example.egg-info/SOURCES.txt'
+[0.936s] writing manifest file 'turtlebot3_example.egg-info/SOURCES.txt'
+[0.937s] running build_ext
+[0.937s] Creating /home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/python3.10/site-packages/turtlebot3-example.egg-link (link to .)
+[0.937s] Installing turtlebot3_absolute_move script to /home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/turtlebot3_example
+[0.938s] Installing turtlebot3_interactive_marker script to /home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/turtlebot3_example
+[0.938s] Installing turtlebot3_obstacle_detection script to /home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/turtlebot3_example
+[0.938s] Installing turtlebot3_patrol_client script to /home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/turtlebot3_example
+[0.938s] Installing turtlebot3_patrol_server script to /home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/turtlebot3_example
+[0.938s] Installing turtlebot3_relative_move script to /home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/turtlebot3_example
+[0.939s] 
+[0.939s] Installed /home/mansa/red_ball_ws/src/build/turtlebot3_example
+[0.939s] running symlink_data
+[0.939s] creating /home/mansa/red_ball_ws/src/install/turtlebot3_example/share
+[0.939s] creating /home/mansa/red_ball_ws/src/install/turtlebot3_example/share/ament_index
+[0.940s] creating /home/mansa/red_ball_ws/src/install/turtlebot3_example/share/ament_index/resource_index
+[0.940s] creating /home/mansa/red_ball_ws/src/install/turtlebot3_example/share/ament_index/resource_index/packages
+[0.940s] symbolically linking /home/mansa/red_ball_ws/src/build/turtlebot3_example/resource/turtlebot3_example -> /home/mansa/red_ball_ws/src/install/turtlebot3_example/share/ament_index/resource_index/packages
+[0.940s] creating /home/mansa/red_ball_ws/src/install/turtlebot3_example/share/turtlebot3_example
+[0.940s] symbolically linking /home/mansa/red_ball_ws/src/build/turtlebot3_example/package.xml -> /home/mansa/red_ball_ws/src/install/turtlebot3_example/share/turtlebot3_example
+[0.973s] Invoked command in '/home/mansa/red_ball_ws/src/build/turtlebot3_example' returned '0': PYTHONPATH=/home/mansa/red_ball_ws/src/build/turtlebot3_example/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mansa/red_ball_ws/src/install/turtlebot3_example/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mansa/red_ball_ws/src/build/turtlebot3_example/build --no-deps symlink_data

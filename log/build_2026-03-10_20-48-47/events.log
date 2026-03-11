@@ -1,0 +1,63 @@
+[0.000000] (-) TimerEvent: {}
+[0.000271] (-) JobUnselected: {'identifier': 'turtlebot3'}
+[0.000287] (-) JobUnselected: {'identifier': 'turtlebot3_bringup'}
+[0.000309] (-) JobUnselected: {'identifier': 'turtlebot3_cartographer'}
+[0.000317] (-) JobUnselected: {'identifier': 'turtlebot3_description'}
+[0.000463] (-) JobUnselected: {'identifier': 'turtlebot3_example'}
+[0.000488] (-) JobUnselected: {'identifier': 'turtlebot3_fake_node'}
+[0.000496] (-) JobUnselected: {'identifier': 'turtlebot3_gazebo'}
+[0.000504] (-) JobUnselected: {'identifier': 'turtlebot3_msgs'}
+[0.000524] (-) JobUnselected: {'identifier': 'turtlebot3_navigation2'}
+[0.000531] (-) JobUnselected: {'identifier': 'turtlebot3_node'}
+[0.000551] (-) JobUnselected: {'identifier': 'turtlebot3_simulations'}
+[0.000558] (-) JobUnselected: {'identifier': 'turtlebot3_teleop'}
+[0.000568] (red_ball_tracker) JobQueued: {'identifier': 'red_ball_tracker', 'dependencies': OrderedDict()}
+[0.000590] (red_ball_tracker) JobStarted: {'identifier': 'red_ball_tracker'}
+[0.099260] (-) TimerEvent: {}
+[0.199551] (-) TimerEvent: {}
+[0.302080] (-) TimerEvent: {}
+[0.402353] (-) TimerEvent: {}
+[0.492541] (red_ball_tracker) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/red_ball_tracker', 'build', '--build-base', '/home/mansa/red_ball_ws/build/red_ball_tracker/build', 'install', '--record', '/home/mansa/red_ball_ws/build/red_ball_tracker/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/mansa/red_ball_ws/src/red_ball_tracker', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': ':/opt/ros/humble/share:/home/mansa/red_ball_ws/src/red_ball_robot/models', 'USER': 'mansa', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/mansa', 'OLDPWD': '/home/mansa/red_ball_ws/src/red_ball_tracker', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '565652', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/mansa/red_ball_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'mansa', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'mansa', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/mansa:@/tmp/.ICE-unix/7317,unix/mansa:/tmp/.ICE-unix/7317', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/9b9da97e_173c_4120_a395_2d4f6e9b371d', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.CPJTL3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.142', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'IGN_GAZEBO_RESOURCE_PATH': ':/opt/ros/humble/share', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/mansa/red_ball_ws/build/red_ball_tracker', 'TURTLEBOT3_MODEL': 'burger', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/mansa/red_ball_ws/build/red_ball_tracker/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages:/home/mansa/red_ball_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/mansa/red_ball_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800', 'CMAKE_PREFIX_PATH': '/home/mansa/red_ball_ws/install/turtlebot3_simulations:/home/mansa/red_ball_ws/install/turtlebot3_navigation2:/home/mansa/red_ball_ws/install/turtlebot3_description:/home/mansa/red_ball_ws/install/turtlebot3_cartographer:/home/mansa/red_ball_ws/install/turtlebot3_bringup:/home/mansa/red_ball_ws/install/turtlebot3'}, 'shell': False}
+[0.505421] (-) TimerEvent: {}
+[0.605751] (-) TimerEvent: {}
+[0.675199] (red_ball_tracker) StdoutLine: {'line': b'running egg_info\n'}
+[0.675483] (red_ball_tracker) StdoutLine: {'line': b'creating ../../build/red_ball_tracker/red_ball_tracker.egg-info\n'}
+[0.675757] (red_ball_tracker) StdoutLine: {'line': b'writing ../../build/red_ball_tracker/red_ball_tracker.egg-info/PKG-INFO\n'}
+[0.675810] (red_ball_tracker) StdoutLine: {'line': b'writing dependency_links to ../../build/red_ball_tracker/red_ball_tracker.egg-info/dependency_links.txt\n'}
+[0.675969] (red_ball_tracker) StdoutLine: {'line': b'writing entry points to ../../build/red_ball_tracker/red_ball_tracker.egg-info/entry_points.txt\n'}
+[0.676012] (red_ball_tracker) StdoutLine: {'line': b'writing requirements to ../../build/red_ball_tracker/red_ball_tracker.egg-info/requires.txt\n'}
+[0.676040] (red_ball_tracker) StdoutLine: {'line': b'writing top-level names to ../../build/red_ball_tracker/red_ball_tracker.egg-info/top_level.txt\n'}
+[0.676153] (red_ball_tracker) StdoutLine: {'line': b"writing manifest file '../../build/red_ball_tracker/red_ball_tracker.egg-info/SOURCES.txt'\n"}
+[0.676919] (red_ball_tracker) StdoutLine: {'line': b"reading manifest file '../../build/red_ball_tracker/red_ball_tracker.egg-info/SOURCES.txt'\n"}
+[0.677337] (red_ball_tracker) StdoutLine: {'line': b"writing manifest file '../../build/red_ball_tracker/red_ball_tracker.egg-info/SOURCES.txt'\n"}
+[0.678244] (red_ball_tracker) StdoutLine: {'line': b'running build\n'}
+[0.678327] (red_ball_tracker) StdoutLine: {'line': b'running build_py\n'}
+[0.678417] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/build/red_ball_tracker/build\n'}
+[0.678503] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib\n'}
+[0.678532] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker\n'}
+[0.678564] (red_ball_tracker) StdoutLine: {'line': b'copying red_ball_tracker/ball_follower.py -> /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker\n'}
+[0.678593] (red_ball_tracker) StdoutLine: {'line': b'copying red_ball_tracker/__init__.py -> /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker\n'}
+[0.678700] (red_ball_tracker) StdoutLine: {'line': b'running install\n'}
+[0.678849] (red_ball_tracker) StdoutLine: {'line': b'running install_lib\n'}
+[0.679207] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker\n'}
+[0.679380] (red_ball_tracker) StdoutLine: {'line': b'copying /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker/ball_follower.py -> /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker\n'}
+[0.679429] (red_ball_tracker) StdoutLine: {'line': b'copying /home/mansa/red_ball_ws/build/red_ball_tracker/build/lib/red_ball_tracker/__init__.py -> /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker\n'}
+[0.679692] (red_ball_tracker) StdoutLine: {'line': b'byte-compiling /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker/ball_follower.py to ball_follower.cpython-310.pyc\n'}
+[0.680090] (red_ball_tracker) StdoutLine: {'line': b'byte-compiling /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker/__init__.py to __init__.cpython-310.pyc\n'}
+[0.680188] (red_ball_tracker) StdoutLine: {'line': b'running install_data\n'}
+[0.680315] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/install/red_ball_tracker/share\n'}
+[0.680364] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/install/red_ball_tracker/share/ament_index\n'}
+[0.680491] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/install/red_ball_tracker/share/ament_index/resource_index\n'}
+[0.680616] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/install/red_ball_tracker/share/ament_index/resource_index/packages\n'}
+[0.680689] (red_ball_tracker) StdoutLine: {'line': b'copying resource/red_ball_tracker -> /home/mansa/red_ball_ws/install/red_ball_tracker/share/ament_index/resource_index/packages\n'}
+[0.680754] (red_ball_tracker) StdoutLine: {'line': b'creating /home/mansa/red_ball_ws/install/red_ball_tracker/share/red_ball_tracker\n'}
+[0.680835] (red_ball_tracker) StdoutLine: {'line': b'copying package.xml -> /home/mansa/red_ball_ws/install/red_ball_tracker/share/red_ball_tracker\n'}
+[0.680865] (red_ball_tracker) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.682111] (red_ball_tracker) StdoutLine: {'line': b'Copying ../../build/red_ball_tracker/red_ball_tracker.egg-info to /home/mansa/red_ball_ws/install/red_ball_tracker/lib/python3.10/site-packages/red_ball_tracker-0.0.0-py3.10.egg-info\n'}
+[0.683020] (red_ball_tracker) StdoutLine: {'line': b'running install_scripts\n'}
+[0.696978] (red_ball_tracker) StdoutLine: {'line': b'Installing ball_follower script to /home/mansa/red_ball_ws/install/red_ball_tracker/lib/red_ball_tracker\n'}
+[0.697910] (red_ball_tracker) StdoutLine: {'line': b"writing list of installed files to '/home/mansa/red_ball_ws/build/red_ball_tracker/install.log'\n"}
+[0.705858] (-) TimerEvent: {}
+[0.717698] (red_ball_tracker) CommandEnded: {'returncode': 0}
+[0.723934] (red_ball_tracker) JobEnded: {'identifier': 'red_ball_tracker', 'rc': 0}
+[0.724999] (-) EventReactorShutdown: {}
